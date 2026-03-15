@@ -1,0 +1,14 @@
+1venv/ 
+venv/ 
+__pycache__/ 
+*.pyc 
+*.dll 
+*.lib 
+*.pyd 
+*.h5 
+*.pkl 
+*.jpg 
+*.jpeg 
+*.png 
+dataset/ 
+data/ 
